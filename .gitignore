@@ -1,0 +1,23 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated output
+/output/*
+
+# Ignore CSV data by default; keep the project test data
+*.csv
+!trades_test.csv

@@ -1,0 +1,19 @@
+{
+  "POR001": {
+    "cash_balance": 50000,
+    "restricted_securities": [
+      "XYZCORP"
+    ],
+    "max_position_pct": 0.40,
+    "current_holdings": {
+      "AAPL": {
+        "quantity": 100,
+        "market_price": 150
+      },
+      "TCS": {
+        "quantity": 50,
+        "market_price": 300
+      }
+    }
+  }
+}
