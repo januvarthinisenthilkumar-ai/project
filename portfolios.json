@@ -1,9 +1,7 @@
 {
   "POR001": {
     "cash_balance": 50000,
-    "restricted_securities": [
-      "XYZCORP"
-    ],
+    "restricted_securities": ["XYZCORP"],
     "max_position_pct": 0.40,
     "current_holdings": {
       "AAPL": {
@@ -15,5 +13,43 @@
         "market_price": 300
       }
     }
+  },
+
+  "POR002": {
+    "cash_balance": 8000,
+    "restricted_securities": [],
+    "max_position_pct": 0.40,
+    "current_holdings": {}
+  },
+
+  "POR003": {
+    "cash_balance": 100000,
+    "restricted_securities": ["BADCO"],
+    "max_position_pct": 0.30,
+    "current_holdings": {
+      "RELIANCE": {
+        "quantity": 30,
+        "market_price": 2400
+      }
+    }
+  },
+
+  "POR004": {
+    "cash_balance": 50000,
+    "restricted_securities": [],
+    "max_position_pct": 0.20,
+    "current_holdings": {
+      "GOOGL": {
+        "quantity": 5,
+        "market_price": 2000
+      }
+    }
+  },
+
+  "POR005": {
+    "cash_balance": 5000,
+    "restricted_securities": [],
+    "max_position_pct": 0.50,
+    "current_holdings": {}
   }
 }
