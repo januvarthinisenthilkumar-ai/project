@@ -1,5 +1,3 @@
-# models/decision.py
-
 from dataclasses import dataclass
 
 @dataclass

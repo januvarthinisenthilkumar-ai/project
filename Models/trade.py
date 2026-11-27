@@ -1,5 +1,3 @@
-# models/trade.py
-
 from dataclasses import dataclass
 
 @dataclass

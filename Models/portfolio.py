@@ -1,5 +1,3 @@
-# models/portfolio.py
-
 from dataclasses import dataclass
 
 @dataclass

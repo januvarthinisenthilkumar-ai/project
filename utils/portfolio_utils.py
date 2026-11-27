@@ -1,4 +1,3 @@
-# utils/portfolio_utils.py
 
 def get_holding_quantity(portfolio, security_id):
 

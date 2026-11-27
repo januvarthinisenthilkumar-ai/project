@@ -1,5 +1,3 @@
-# services/trade_checker.py
-
 from Models.decision import TradeDecision
 
 from services.validation_services import (

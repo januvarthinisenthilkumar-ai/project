@@ -1,5 +1,3 @@
-# services/validation_service.py
-
 def validate_trade(trade):
 
     if trade.quantity <= 0:

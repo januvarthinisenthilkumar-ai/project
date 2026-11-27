@@ -1,5 +1,3 @@
-# services/concentration_service.py
-
 from utils.portfolio_utils import (
     get_holding_quantity
 )
